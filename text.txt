@@ -1,0 +1,29 @@
+Hello,It's Me
+Shreya
+And I'm a Frontend 
+
+AboutMe
+Frontend Developer
+Frontend developer with experience building singlre-page web application and a knack for creating attractive user interfaces. skilled experience in javascript,HTML,CSS,PHP,BOOTSTRAP.
+OurServices
+
+App Design
+I'm UI/UX Designer with a great passion to my work. The main goal is to create modern, attractive and user-friendly interfaces and find creative and simple solutions for your business.
+UI/UX Design
+
+You cannot make a good design if you do not understand people; design is made for people.
+Web Development
+Motivated designer and developer with experience creating custom websites through PHP and CSS. Strong collaboration skills and proven history of application development. DHTML and JavaScript. MS Access and MySQL.
+LatestProject
+
+Iris flower detection
+In this project I try detect the iris flower type by using machine learning predication model.And deployed in streamlit python
+
+dynamics website Deployment in AWS
+In this project I try deployed dynamics website in AWS.so that we can add deleted the data by connecting to databases.
+
+Perssonal Portfolio
+In this project I try making my own portfolio website for myself. Showcase my projects, my social media handles, my experience on the website.
+
+Cab Booking
+In this project we can book a cab by using java.
